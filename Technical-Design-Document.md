@@ -1,3 +1,11 @@
+# Content version history
+
+|Time	|Ver	|Author	|Changes/improvement|
+| ------ | ------ | ------ | ------ |
+|10-09-2021	|0.0	|Filzi	| |
+|06-10-2021	|0.1	|Filzi	|Penerapan Firebase|
+
+
 # 1	Introduction
 
 Incremental Game merupakan sebuah idle game di mana player diharuskan untuk meng-tap layar game untuk meningkatkat poindan membuka beberapa fitur. Game ini akan mengimplementasikan fitur Unlock dan Upgrade Resource dan juga mengimplementasikan fitur Achievement.
